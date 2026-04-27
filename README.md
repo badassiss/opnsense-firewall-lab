@@ -11,7 +11,7 @@ This lab simulates a real-world network security architecture using OPNsense 26.
 ---
 
 ## Network Topology
-
+![Topology](screenshots/topology.png)
 ```
                         Internet (WAN)
                               |
@@ -72,6 +72,7 @@ This lab simulates a real-world network security architecture using OPNsense 26.
 ---
 
 ## Firewall Rules
+![Firewall Rules](screenshots/firewall-rules-user.png)
 
 ### Admin Zone (VLAN 10) — Full Access
 ```
@@ -116,13 +117,8 @@ Pass  | DMZ net → any        | Limited internet for updates
 - ET Open Emerging Info
 
 ### Sample Alert
-```
-2026-04-26T13:31:51  SID:2027397  Interface:LAN
-Source: 192.168.10.2  Action: allowed
-Alert: ET INFO Spotify P2P Client Detection
-```
 
----
+![Firewall Rules](screenshots/firewall-rules-user.png)
 
 ## VLAN Isolation Test Results
 
